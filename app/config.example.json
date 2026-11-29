@@ -1,0 +1,16 @@
+{
+  "setup": "/absolute/path/setup.tcl",
+  "pairs": "/absolute/path/reviewed_pairs.tsv",
+  "command": [
+    "openroad",
+    "-exit",
+    "-no_init"
+  ],
+  "max_candidates": 500,
+  "path_limit": 5000,
+  "seed": 42,
+  "timeout": 1800,
+  "design": "YOUR_DESIGN",
+  "family": "YOUR_CIRCUIT_FAMILY",
+  "rc": "placement"
+}

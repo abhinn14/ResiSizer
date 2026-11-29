@@ -1,0 +1,3 @@
+numpy>=1.24
+torch>=2.2
+liberty-parser>=0.0.25

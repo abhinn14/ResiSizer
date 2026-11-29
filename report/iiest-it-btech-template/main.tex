@@ -1,0 +1,70 @@
+%% ============================================================
+%%  B.Tech. Project Report TEMPLATE
+%%  Department of Information Technology
+%%  Indian Institute of Engineering Science and Technology, Shibpur
+%%
+%%  1. Fill in your details below.
+%%  2. Write your text in frontmatter/ and chapters/.
+%%  3. Compile:  latexmk -pdf main.tex
+%%     (or pdflatex → bibtex → pdflatex ×2;  on Overleaf just Recompile)
+%% ============================================================
+\documentclass{iiest-it-btech}
+
+% ---------------- Extra packages ----------------
+\usepackage[ruled,vlined,linesnumbered]{algorithm2e}
+\usepackage{listings}
+\usepackage{siunitx}
+
+% ================= YOUR DETAILS (EDIT THESE) =================
+\thesistitle{ResiSizer: Residual Graph Learning for Adaptive ASIC Gate Sizing}
+% One \student line per group member (single-student projects: keep just one line)
+\student{Rishi Raj Mukherjee}{2023ITB087}
+\courseyear{B.\,Tech 4\textsuperscript{th} Year -- 7\textsuperscript{th} Sem}
+\department{Department of Information Technology}
+\instituteshort{IIEST, Shibpur}
+%           {name on cover}           {name on certificate}    {designation on certificate}
+\supervisor{[Supervisor name]}{[Supervisor name]}{[Designation], Information Technology}
+\hod{[HOD name]}{HOD, Information Technology}
+\reporttype{progress report}   % or: progress report / thesis
+\degreename{Bachelor of Technology in Information Technology (B.\,Tech IT)}
+\logofile{figures/iiest-logo}
+% =============================================================
+
+\begin{document}
+
+% ---------- Pages 1–3 ----------
+\maketitle                              % 1  Cover
+\input{frontmatter/acknowledgement}     % 2  Acknowledgement
+\input{frontmatter/certificate}         % 3  Certificate
+
+% ---------- Abstract and lists ----------
+\input{frontmatter/abstract}
+
+\tableofcontents
+\clearpage
+\addcontentsline{toc}{chapter}{List of Figures}
+\listoffigures
+\clearpage
+\addcontentsline{toc}{chapter}{List of Tables}
+\listoftables
+\clearpage
+
+\input{frontmatter/abbreviations}
+
+% ---------- Chapters (add/remove as needed) ----------
+\input{chapters/ch1-introduction}
+\input{chapters/ch2-literature}
+\input{chapters/ch3-methodology}
+\input{chapters/ch4-results}
+\input{chapters/ch5-conclusion}
+
+% ---------- References & appendix ----------
+\clearpage
+\addcontentsline{toc}{chapter}{References}
+\bibliographystyle{unsrtnat}   % numbered in order of citation
+\bibliography{references}
+
+\appendix
+\input{chapters/appendix-a}
+
+\end{document}

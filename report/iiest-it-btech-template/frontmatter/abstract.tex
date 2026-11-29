@@ -1,0 +1,10 @@
+\begin{abstract}
+Timing closure is a central problem in application-specific integrated circuit design. Standard-cell gate sizing can reduce setup timing violations but also changes capacitance, area and electrical loading. Existing electronic design automation tools use analytical estimates to guide optimisation. This project investigates whether learning the residual error of such estimates improves candidate ranking and whether circuit topology and uncertainty-aware validation contribute useful information at acceptable computational cost.
+
+The proposed ResiSizer architecture uses OpenROAD and OpenSTA as the physical-design and timing-analysis infrastructure, rather than implementing a separate timing engine. Legal candidate replacements are to be obtained from characterised standard-cell libraries. A fixed-path analytical timing proxy and a supervised directional message-passing network are designed to predict changes in total negative slack. Direct and residual neural models are compared against the analytical estimate, with independent circuit-level data partitions. Candidate validation is intended to retain only timing-beneficial changes within a specified area budget.
+
+The Part-I workbench includes a desktop interface, graph and placement extraction adapter, candidate audit procedure, neural model implementation, analysis scripts and a conservative single-move optimisation procedure. The public ICCAD 2024 gate-sizing benchmark establishes the intended experimental scale. For example, its published NVDLA partition M baseline contains 27,553 gates. Software-level tests have been executed, but benchmark retrieval and EDA execution were unavailable in the development environment. No original ASIC timing improvement, trained ASIC checkpoint or runtime speedup is claimed. The next milestone is reproduction of the reference EDA flow, followed by data generation and held-out evaluation.
+
+\vspace{0.8em}
+\noindent\textbf{Keywords:} gate sizing, static timing analysis, graph neural network, residual learning, timing closure.
+\end{abstract}
